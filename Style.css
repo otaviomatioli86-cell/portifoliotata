@@ -1,0 +1,156 @@
+body {
+   background: linear-gradient(3deg, rgba(2, 0, 36, 1) 75%, rgba(9, 9, 121, 1) 100%);
+
+
+
+   font-family: Arial, sans-serif;
+   color: white;
+   margin: 0;
+   padding: 0;
+}
+
+#menu {
+   background: linear-gradient(178deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+   margin-top: -21px;
+   width: 325px;
+   height: 1200px;
+   padding: 20px;
+   text-align: center;
+}
+
+.logo {
+   width: 150px;
+   margin-top: 30%;
+   border-radius: 50%;
+   border: 6px double #000000;
+}
+
+h1 {
+   fonte-size: 1, 5rem;
+   font-family: "DM Serif Text", serif;
+   
+   
+}
+
+h2 {
+   fonte-size: 1, 5rem;
+   font-family: "Gwendolyn", cursive;
+
+}
+
+.link1{
+ text-decoration: none;
+}
+
+
+
+
+
+
+
+header {
+    float: left;
+}
+
+
+.info0 {
+     background-image: linear-gradient(109.6deg, rgb(74, 111, 160) 11.2%, rgb(127, 156, 194) 65%, rgb(127, 136, 150) 100.2%);
+    margin: 2rem 1rem 0.5rem 22rem;
+    border-radius: 20rem;
+    padding: 0.5rem;
+    box-shadow: 8px 8px 8px rgb(0, 0, 0, 0.4);
+}
+
+
+
+.info1 {
+    background-image:(rgb(38, 136, 18));
+    margin: 2rem 1rem 0.5rem 22rem;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    box-shadow: 8px 8px 8px rgb(0, 0, 0, 0.4)
+}
+
+.info2 {
+    background-image: linear-gradient(109.6deg, rgb(74, 111, 160) 11.2%, rgb(127, 156, 194) 65%, rgb(127, 136, 150) 100.2%);
+    margin: 2rem 1rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    width: 350px;
+    height: 250px;
+    box-shadow: 8px 8px 8px rgb(0, 0, 0, 0.4);
+}
+
+.info3 {
+    background-image: linear-gradient(109.6deg, rgb(74, 111, 160) 11.2%, rgb(127, 156, 194) 65%, rgb(127, 136, 150) 100.2%);
+    margin: 2rem 1rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    width: 350px;
+    height: 250px;
+    box-shadow: 8px 8px 8px rgb(0, 0, 0, 0.4)
+}
+
+.info4 {
+    background-image: linear-gradient(109.6deg, rgb(74, 111, 160) 11.2%, rgb(127, 156, 194) 65%, rgb(127, 136, 150) 100.2%);
+    margin: 2rem 1rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    width: 350px;
+    height: 250px;
+    box-shadow: 8px 8px 8px rgb(0, 0, 0, 0.4)
+}
+
+
+
+.info5 {
+    background-image: linear-gradient(109.6deg, rgb(74, 111, 160) 11.2%, rgb(127, 156, 194) 65%, rgb(127, 136, 150) 100.2%);
+    margin: 2rem 1rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    width: 350px;
+    height: 250px;
+    box-shadow: 8px 8px 8px rgb(0, 0, 0, 0.4)
+}
+
+.info6 {
+    background-image: linear-gradient(109.6deg, rgb(74, 111, 160) 11.2%, rgb(127, 156, 194) 65%, rgb(127, 136, 150) 100.2%);
+    margin: 2rem 1rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    width: 350px;
+    height: 250px;
+    box-shadow: 8px 8px 8px rgb(0, 0, 0, 0.4)
+}
+
+.info7 {
+    background-image: linear-gradient(109.6deg, rgb(74, 111, 160) 11.2%, rgb(127, 156, 194) 65%, rgb(127, 136, 150) 100.2%);
+    margin: 2rem 1rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    width: 350px;
+    height: 250px;
+    box-shadow: 8px 8px 8px rgb(0, 0, 0, 0.4)
+}
+#conteudo{
+   display:flex;
+   flex-wrap: wrap;
+   justify-content:center;
+}
+h3{
+    
+    text-align:center;
+    font-size: 1.3rem;
+    font-family: sans-serif;
+    text-shadow: 8px 8px 8px rgb(0, 0, 0, 0.4) ;
+
+}
+
+footer{
+    background-color: rgba(0, 255, 255, 0.493);
+    padding:0.10rem;
+    clear:both;
+    text-align: center;
+    color: aliceblue;
+    font-size: 2rem;
+}

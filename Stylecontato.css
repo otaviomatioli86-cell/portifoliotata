@@ -1,0 +1,27 @@
+form {
+    width: 900px;
+margin: auto 20rem auto 21rem;
+}
+ 
+fieldset {
+    border: 1px solid white;
+    margin: 30px;
+} 
+
+input .BTN {
+border-color: aliceblue;
+
+
+}
+
+fieldset#usuario {
+    background: url(Img/usuario.png ) no-repeat center;
+}
+
+fieldset#endereco {
+    background: url(Img/endereco.png) no-repeat 95% 95%;
+}
+
+fieldset#mensagem {
+    background: url(Img/imgg.jfif) no-repeat 95% 95%;
+}
